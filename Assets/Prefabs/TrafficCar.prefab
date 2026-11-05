@@ -102,6 +102,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8928676311747560420}
   - component: {fileID: 7071268573889096792}
+  - component: {fileID: 3067128907077896294}
   m_Layer: 0
   m_Name: Body
   m_TagString: Untagged
@@ -184,6 +185,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &3067128907077896294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3755538400028023112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c9a08ab0a8893d4a9cf5475318f8d3f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSkin
+  roster: {fileID: 11400000, guid: a0f01ccc52646984797fe1428240affd, type: 2}
+  body: {fileID: 7071268573889096792}
 --- !u!1 &4503597383960665124
 GameObject:
   m_ObjectHideFlags: 0
@@ -235,6 +250,8 @@ MonoBehaviour:
   bodyRenderer: {fileID: 7071268573889096792}
   ownSpeed: 4
   despawnY: -8
+  hitWidth: 0.8
+  dodgeWindow: 0.3
 --- !u!50 &7026421811413325383
 Rigidbody2D:
   serializedVersion: 5

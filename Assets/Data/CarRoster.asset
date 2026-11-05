@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 929a3c6aeb790ce42af7636c7df7b2ba, type: 3}
+  m_Name: CarRoster
+  m_EditorClassIdentifier: Assembly-CSharp::CarRoster
+  cars:
+  - displayName: C6
+    rear: {fileID: -2533223082301936624, guid: 0a57e512f88dd09448144fe542ba5972, type: 3}
+    front: {fileID: 0}
+    unlockScore: 0
+  - displayName: GTR
+    rear: {fileID: 6209640944259939825, guid: 8fdeb0bee57fa89479921040837d99ef, type: 3}
+    front: {fileID: 0}
+    unlockScore: 30000

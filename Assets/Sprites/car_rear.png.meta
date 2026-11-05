@@ -1,10 +1,31 @@
 fileFormatVersion: 2
-guid: 2caa5575ea84e144d9e3666f81ebe08c
+guid: 0a57e512f88dd09448144fe542ba5972
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3192931040643885151
-    second: car_rear_0
+      213: 7286529336942536575
+    second: Geometric Charcoal Corvette Rear View_0
+  - first:
+      213: -2533223082301936624
+    second: Geometric Charcoal Corvette Rear View_1
+  - first:
+      213: 1698186310096522443
+    second: Geometric Charcoal Corvette Rear View_2
+  - first:
+      213: 393123207897221954
+    second: Geometric Charcoal Corvette Rear View_3
+  - first:
+      213: -4293247935685125785
+    second: Geometric Charcoal Corvette Rear View_4
+  - first:
+      213: 2102688876014043099
+    second: Geometric Charcoal Corvette Rear View_5
+  - first:
+      213: 2939470566436572207
+    second: Geometric Charcoal Corvette Rear View_6
+  - first:
+      213: 6049940988331278471
+    second: Geometric Charcoal Corvette Rear View_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 800
+  spritePixelsToUnits: 1200
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,13 +136,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: car_rear_0
+      name: Geometric Charcoal Corvette Rear View_0
       rect:
         serializedVersion: 2
-        x: 88
-        y: 2
-        width: 849
-        height: 508
+        x: 0
+        y: 295
+        width: 78
+        height: 185
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +151,162 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1a75a1aa22e60b3d0800000000000000
-      internalID: -3192931040643885151
+      spriteID: f772ce583d3fe1560800000000000000
+      internalID: 7286529336942536575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 1709
+        height: 852
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ca29a370f28dcd0800000000000000
+      internalID: -2533223082301936624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 446
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc0cbf937b219710800000000000000
+      internalID: 1698186310096522443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_3
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 436
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b0da78977a47500800000000000000
+      internalID: 393123207897221954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_4
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 114
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7691fc4cfb15b64c0800000000000000
+      internalID: -4293247935685125785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_5
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 120
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf7bf764604e2d10800000000000000
+      internalID: 2102688876014043099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_6
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 7
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c0b2cf7e81bc820800000000000000
+      internalID: 2939470566436572207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Geometric Charcoal Corvette Rear View_7
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 0
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780cf816645b5f350800000000000000
+      internalID: 6049940988331278471
       vertices: []
       indices: 
       edges: []
@@ -150,7 +325,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      car_rear_0: -3192931040643885151
+      Geometric Charcoal Corvette Rear View_0: 7286529336942536575
+      Geometric Charcoal Corvette Rear View_1: -2533223082301936624
+      Geometric Charcoal Corvette Rear View_2: 1698186310096522443
+      Geometric Charcoal Corvette Rear View_3: 393123207897221954
+      Geometric Charcoal Corvette Rear View_4: -4293247935685125785
+      Geometric Charcoal Corvette Rear View_5: 2102688876014043099
+      Geometric Charcoal Corvette Rear View_6: 2939470566436572207
+      Geometric Charcoal Corvette Rear View_7: 6049940988331278471
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,76 @@
+Blacklisted — Credits, Licenses and AI-Use Disclosure
+CAP4052 Game Project — Lenyn Murillo, 6592137
+
+
+Blacklisted is a non-commercial fan project made solely for educational
+purposes as coursework for CAP4052. It is not for sale or distribution. 
+It is inspired by the Need for Speed series and is not affiliated with or 
+endorsed by Electronic Arts, Criterion Games, General Motors, Nissan, or any other company referenced.
+All trademarks and vehicle designs belong to their respective owners.
+
+
+DESIGN AND DEVELOPMENT
+Game concept, rules and mechanics design, difficulty and balance tuning,
+scene and UI setup in Unity, integration of all scripts and assets,
+playtesting, audio editing.
+
+
+ART
+Player car sprites
+
+Traffic cars (red, blue, yellow), police car, car shadow, streetlight, streetlight glow, sun glow, nitro exhaust flame.
+
+Built in Unity (no external art file): Road, lane markings, grass and HUD shapes (Unity primitive sprites).
+
+
+MUSIC
+ONLAP "Copyright Free" music
+	Channel: https://www.youtube.com/channel/UCDu5kwaUa5eokd1ugr8-IoA
+	Menu: "Losing My Mind"
+	Race: "Crawling In the Dark", "Unstoppable"
+	License: " You just have to credit "ONLAP - Name of the Song" and ONLAP main links  
+		into your video description (Spotify and others, links available into this description)."
+Instagram:onlap_music  
+Contact:contact@onlap-music.com
+	
+
+
+SOUND EFFECTS
+Driving and transmission sounds: 
+	extracted from: https://www.youtube.com/watch?v=FstXpvGzxZI
+	Edited in Audacity (trimmed into cruise, nitro and slowdown clips, volume normalized).
+
+FONTS
+Personal Use AND Non-commercial use only fonts:
+Who asks satan by fontmonger @ https://fontmonger.com/
+Nightside by vintype @ https://vintype.com/
+LiberationSans (TextMeshPro default) — SIL Open Font License
+
+
+SOFTWARE AND TOOLS
+------------------
+Unity [6000.x.xf1] with Universal Render Pipeline, Input System and
+TextMeshPro (Unity Technologies)
+Audacity — audio editing
+Git and GitHub — version control
+
+
+AI-USE DISCLOSURE
+-----------------
+Claude (Anthropic), an AI assistant, was used throughout development as a
+step-by-step guide and coding partner.
+
+What Claude did
+  - Explained Unity setup steps (scenes, prefabs, UI, post-processing,
+    import settings) and helped diagnose errors.
+
+What I did
+  - Came up with the game concept and every feature request: chase camera,
+    nitro behaviour, near misses, car unlocks, police pursuit, ram
+    attacks, speed effects.
+  - Built every scene in Unity, wired all components, and integrated each
+    script.
+  - Playtested every change and directed the fixes (near-miss
+    sensitivity, hitbox size, ram timing, cop behaviour, speed tuning).
+  - Drew the player car art and edited all audio.
+
